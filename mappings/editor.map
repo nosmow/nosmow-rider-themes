@@ -1,0 +1,119 @@
+// Formato: CLAVE  rol [italic|bold|bolditalic] [bg:rol] [fx:rol:tipo] [stripe:rol]
+// "@CLAVE rol" = color del editor (sección <colors>). Tipos fx: box, underline, wave, strike.
+
+// ── Colores del editor ──
+@CARET_COLOR                      caret
+@CARET_ROW_COLOR                  caretRow
+@GUTTER_BACKGROUND                gutterBg
+@LINE_NUMBERS_COLOR               lineNum
+@LINE_NUMBER_ON_CARET_ROW_COLOR   lineNumActive
+@INDENT_GUIDE                     indent
+@SELECTED_INDENT_GUIDE            indentActive
+@RIGHT_MARGIN_COLOR               indent
+@VISUAL_INDENT_GUIDE              indent
+@SELECTION_BACKGROUND             selection
+@WHITESPACES                      whitespace
+@METHOD_SEPARATORS_COLOR          indent
+@TEARLINE_COLOR                   indent
+@SELECTED_TEARLINE_COLOR          indentActive
+@CONSOLE_BACKGROUND_KEY           consoleBg
+@ADDED_LINES_COLOR                added
+@MODIFIED_LINES_COLOR             modified
+@DELETED_LINES_COLOR              deleted
+@WHITESPACES_MODIFIED_LINES_COLOR modified
+@ANNOTATIONS_COLOR                comment
+@FOLDED_TEXT_BORDER_COLOR         indentActive
+
+// ── Base de todos los lenguajes (Language Defaults) ──
+TEXT                              text bg:editorBg
+DEFAULT_IDENTIFIER                text
+DEFAULT_KEYWORD                   keyword
+DEFAULT_STRING                    string
+DEFAULT_VALID_STRING_ESCAPE       escape
+DEFAULT_INVALID_STRING_ESCAPE     escape fx:error:wave
+DEFAULT_NUMBER                    number
+DEFAULT_CONSTANT                  constant italic
+DEFAULT_PREDEFINED_SYMBOL         keyword
+DEFAULT_LINE_COMMENT              comment italic
+DEFAULT_BLOCK_COMMENT             comment italic
+DEFAULT_DOC_COMMENT               docComment italic
+DEFAULT_DOC_COMMENT_TAG           docTag
+DEFAULT_DOC_COMMENT_TAG_VALUE     docTag italic
+DEFAULT_DOC_MARKUP                docTag
+TODO_DEFAULT_ATTRIBUTES           todo italic
+DEFAULT_OPERATION_SIGN            punct
+DEFAULT_PARENTHS                  punct
+DEFAULT_BRACES                    punct
+DEFAULT_BRACKETS                  punct
+DEFAULT_DOT                       punct
+DEFAULT_COMMA                     punct
+DEFAULT_SEMICOLON                 punct
+DEFAULT_CLASS_NAME                type
+DEFAULT_CLASS_REFERENCE           type
+DEFAULT_INTERFACE_NAME            interface italic
+DEFAULT_METADATA                  attribute
+DEFAULT_FUNCTION_DECLARATION      method
+DEFAULT_FUNCTION_CALL             method
+DEFAULT_INSTANCE_METHOD           method
+DEFAULT_STATIC_METHOD             method italic
+DEFAULT_INSTANCE_FIELD            field
+DEFAULT_STATIC_FIELD              field italic
+DEFAULT_GLOBAL_VARIABLE           field italic
+DEFAULT_LOCAL_VARIABLE            local
+DEFAULT_REASSIGNED_LOCAL_VARIABLE local
+DEFAULT_PARAMETER                 param
+DEFAULT_REASSIGNED_PARAMETER      param
+DEFAULT_LABEL                     punct
+DEFAULT_TAG                       tag
+DEFAULT_ATTRIBUTE                 attrName
+DEFAULT_ENTITY                    escape
+
+// ── Resaltados del editor ──
+IDENTIFIER_UNDER_CARET_ATTRIBUTES       bg:caretIdent
+WRITE_IDENTIFIER_UNDER_CARET_ATTRIBUTES bg:writeIdent
+SEARCH_RESULT_ATTRIBUTES                bg:search
+TEXT_SEARCH_RESULT_ATTRIBUTES           bg:search
+WRITE_SEARCH_RESULT_ATTRIBUTES          bg:writeIdent
+MATCHED_BRACE_ATTRIBUTES                bg:brace bold
+FOLDED_TEXT_ATTRIBUTES                  comment bg:caretRow
+HYPERLINK_ATTRIBUTES                    link fx:link:underline
+FOLLOWED_HYPERLINK_ATTRIBUTES           link fx:link:underline
+INLINE_PARAMETER_HINT                   hint bg:hintBg
+INLINE_PARAMETER_HINT_HIGHLIGHTED       text bg:hintBg
+INLINE_PARAMETER_HINT_CURRENT           text bg:brace
+INLAY_DEFAULT                           hint bg:hintBg
+NOT_USED_ELEMENT_ATTRIBUTES             unused
+DEPRECATED_ATTRIBUTES                   fx:comment:strike
+ReSharper.HINT                          fx:unused:underline
+
+// ── Consola, logs y diff ──
+CONSOLE_NORMAL_OUTPUT           text
+CONSOLE_SYSTEM_OUTPUT           comment
+CONSOLE_ERROR_OUTPUT            error
+CONSOLE_USER_INPUT              string italic
+CONSOLE_BLACK_OUTPUT            lineNum
+CONSOLE_RED_OUTPUT              error
+CONSOLE_RED_BRIGHT_OUTPUT       error
+CONSOLE_GREEN_OUTPUT            string
+CONSOLE_GREEN_BRIGHT_OUTPUT     string
+CONSOLE_YELLOW_OUTPUT           todo
+CONSOLE_YELLOW_BRIGHT_OUTPUT    todo
+CONSOLE_BLUE_OUTPUT             link
+CONSOLE_BLUE_BRIGHT_OUTPUT      link
+CONSOLE_MAGENTA_OUTPUT          keyword
+CONSOLE_MAGENTA_BRIGHT_OUTPUT   keyword
+CONSOLE_CYAN_OUTPUT             type
+CONSOLE_CYAN_BRIGHT_OUTPUT      type
+CONSOLE_GRAY_OUTPUT             comment
+CONSOLE_DARKGRAY_OUTPUT         lineNum
+CONSOLE_WHITE_OUTPUT            text
+LOG_ERROR_OUTPUT                error
+LOG_WARNING_OUTPUT              todo
+LOG_INFO_OUTPUT                 text
+LOG_DEBUG_OUTPUT                comment
+LOG_VERBOSE_OUTPUT              comment
+LOG_EXPIRED_ENTRY               unused
+DIFF_INSERTED                   bg:added stripe:added
+DIFF_MODIFIED                   bg:modified stripe:modified
+DIFF_DELETED                    bg:deleted stripe:deleted
+DIFF_CONFLICT                   bg:writeIdent stripe:error

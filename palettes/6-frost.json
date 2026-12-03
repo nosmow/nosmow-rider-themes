@@ -1,0 +1,28 @@
+{
+  "name": "Nosmow Frost",
+  "id": "NosmowFrost",
+  "dark": false,
+  "ui": {
+    "bg0": "#E3E8EE", "bg1": "#EAEEF3", "bg2": "#F0F3F7", "bg3": "#DDE3EA", "border": "#CDD5DF",
+    "fg": "#2F3640", "fgDim": "#636D7A", "fgMuted": "#97A0AC",
+    "accent": "#3C78A8", "accentSoft": "#D3E2F0", "link": "#2B6CB0",
+    "selection": "#D3E0EE", "selectionInactive": "#DFE5EC", "hover": "#E1E7EE",
+    "scrollThumb": "#AEB8C580", "scrollThumbHover": "#97A2B0"
+  },
+  "editor": {
+    "editorBg": "#F5F7FA", "gutterBg": "#F0F3F7", "consoleBg": "#F0F3F7",
+    "caret": "#2F3640", "caretRow": "#ECF0F5", "lineNum": "#AEB7C2", "lineNumActive": "#636D7A",
+    "indent": "#E1E6EC", "indentActive": "#C8D0DA", "whitespace": "#D5DCE4", "selection": "#D3E0EE",
+    "added": "#D2EAD8", "modified": "#D5E2F2", "deleted": "#F0D5D8",
+    "caretIdent": "#E0E6EE", "writeIdent": "#F0DCE2", "search": "#F7EBB8", "brace": "#D3E0EE",
+    "hint": "#8A94A1", "hintBg": "#E8ECF1", "link": "#2B6CB0", "error": "#B83A48", "unused": "#A0A8B3",
+    "text": "#2F3640", "local": "#2F3640", "punct": "#636D7A", "namespace": "#636D7A",
+    "comment": "#8A94A3", "docComment": "#5F8A80", "docTag": "#4B7A70", "todo": "#9A6A0E", "inactive": "#B9C1CB",
+    "keyword": "#5A5DB5", "string": "#3B7D4F", "escape": "#9A6A0E", "regexp": "#1F7A8C",
+    "number": "#B5532E", "constant": "#B5532E",
+    "type": "#1F7A8C", "interface": "#2C8C9E", "struct": "#2A7F6A", "enum": "#8A6A10",
+    "delegate": "#2B6CB0", "typeParam": "#4A6FA0", "attribute": "#6A62A8",
+    "method": "#7A4AA0", "field": "#355D8C", "event": "#B04A6E", "param": "#A0623A",
+    "tag": "#1F7A8C", "attrName": "#355D8C", "attrValue": "#3B7D4F"
+  }
+}

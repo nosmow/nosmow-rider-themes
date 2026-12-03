@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40">
+  <!-- Nosmow Themes: cielo crepuscular + panel de cristal con la "N" -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#36285A"/>
+      <stop offset="0.55" stop-color="#1F2A3A"/>
+      <stop offset="1" stop-color="#1E4A47"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="letter" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#96E6E0"/>
+      <stop offset="1" stop-color="#C792EA"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="38" height="38" rx="9" fill="url(#sky)"/>
+  <!-- luna -->
+  <circle cx="30" cy="9.5" r="4" fill="#F5C77E"/>
+  <circle cx="31.8" cy="8.3" r="3.4" fill="#2A2C46"/>
+  <!-- panel de cristal -->
+  <rect x="6" y="11" width="24" height="23" rx="4.5" fill="url(#glass)" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="0.8"/>
+  <!-- N -->
+  <path d="M11.5 29V16h2.6l6.3 8.4V16h2.6v13h-2.5l-6.4-8.5V29z" fill="url(#letter)"/>
+</svg>

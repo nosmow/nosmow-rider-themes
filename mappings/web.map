@@ -1,0 +1,111 @@
+// JavaScript, TypeScript, CSS, HTML, XML/XAML/csproj
+
+// ── JavaScript ──
+JS.KEYWORD                  keyword
+JS.STRING                   string
+JS.NUMBER                   number
+JS.REGEXP                   regexp
+JS.VALID_STRING_ESCAPE      escape
+JS.INVALID_STRING_ESCAPE    escape fx:error:wave
+JS.LINE_COMMENT             comment italic
+JS.BLOCK_COMMENT            comment italic
+JS.DOC_COMMENT              docComment italic
+JS.DOC_TAG                  docTag
+JS.DOC_MARKUP               docTag
+JS.CLASS                    type
+JS.GLOBAL_FUNCTION          method
+JS.INSTANCE_MEMBER_FUNCTION method
+JS.STATIC_MEMBER_FUNCTION   method italic
+JS.GLOBAL_VARIABLE          field italic
+JS.INSTANCE_MEMBER_VARIABLE field
+JS.STATIC_MEMBER_VARIABLE   field italic
+JS.LOCAL_VARIABLE           local
+JS.PARAMETER                param
+JS.MODULE_NAME              namespace
+JS.LABEL                    punct
+JS.FUNCTION_ARROW           keyword
+JS.OPERATION_SIGN           punct
+JS.BRACES                   punct
+JS.BRACKETS                 punct
+JS.PARENTHS                 punct
+JS.COMMA                    punct
+JS.DOT                      punct
+JS.SEMICOLON                punct
+
+// ── TypeScript ──
+TS.KEYWORD                  keyword
+TS.STRING                   string
+TS.NUMBER                   number
+TS.REGEXP                   regexp
+TS.VALID_STRING_ESCAPE      escape
+TS.INVALID_STRING_ESCAPE    escape fx:error:wave
+TS.LINE_COMMENT             comment italic
+TS.BLOCK_COMMENT            comment italic
+TS.DOC_COMMENT              docComment italic
+TS.DOC_TAG                  docTag
+TS.DOC_MARKUP               docTag
+TS.CLASS                    type
+TS.INTERFACE                interface italic
+TS.TYPE_PARAMETER           typeParam italic
+TS.GLOBAL_FUNCTION          method
+TS.INSTANCE_MEMBER_FUNCTION method
+TS.STATIC_MEMBER_FUNCTION   method italic
+TS.GLOBAL_VARIABLE          field italic
+TS.INSTANCE_MEMBER_VARIABLE field
+TS.STATIC_MEMBER_VARIABLE   field italic
+TS.LOCAL_VARIABLE           local
+TS.PARAMETER                param
+TS.MODULE_NAME              namespace
+TS.FUNCTION_ARROW           keyword
+TS.OPERATION_SIGN           punct
+TS.BRACES                   punct
+TS.BRACKETS                 punct
+TS.PARENTHS                 punct
+TS.COMMA                    punct
+TS.DOT                      punct
+TS.SEMICOLON                punct
+
+// ── CSS / SCSS / USS (Unity UI Toolkit) ──
+CSS.TAG_NAME                tag
+CSS.IDENT                   type
+CSS.PROPERTY_NAME           attrName
+CSS.PROPERTY_VALUE          text
+CSS.KEYWORD                 keyword
+CSS.IMPORTANT               keyword bold
+CSS.PSEUDO                  keyword italic
+CSS.STRING                  string
+CSS.NUMBER                  number
+CSS.COLOR                   number
+CSS.UNICODE.RANGE           number
+CSS.FUNCTION                method
+CSS.URL                     link
+CSS.COMMENT                 comment italic
+CSS.BRACES                  punct
+CSS.BRACKETS                punct
+CSS.PARENTHESES             punct
+CSS.COLON                   punct
+CSS.SEMICOLON               punct
+CSS.COMMA                   punct
+CSS.DOT                     punct
+CSS.OPERATORS               punct
+
+// ── HTML ──
+HTML_TAG                    punct
+HTML_TAG_NAME               tag
+HTML_ATTRIBUTE_NAME         attrName
+HTML_ATTRIBUTE_VALUE        attrValue
+HTML_ENTITY_REFERENCE       escape
+HTML_COMMENT                comment italic
+HTML_CODE                   text
+
+// ── XML / XAML / .csproj / UXML ──
+XML_TAG                     punct
+XML_TAG_NAME                tag
+XML_CUSTOM_TAG_NAME         tag
+XML_NS_PREFIX               namespace
+XML_ATTRIBUTE_NAME          attrName
+XML_ATTRIBUTE_VALUE         attrValue
+XML_ENTITY_REFERENCE        escape
+XML_COMMENT                 comment italic
+XML_PROLOGUE                comment
+XML_TAG_DATA                text

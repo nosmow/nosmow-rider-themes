@@ -1,0 +1,58 @@
+// C#, VB, F#, Razor/ASP.NET, Unity y C++/HLSL (shaders) — claves de ReSharper en Rider
+
+// ── C# / .NET ──
+ReSharper.STATIC_CLASS_IDENTIFIER         type italic
+ReSharper.STRUCT_IDENTIFIER               struct
+ReSharper.ENUM_IDENTIFIER                 enum
+ReSharper.DELEGATE_IDENTIFIER             delegate
+ReSharper.TYPE_PARAMETER_IDENTIFIER       typeParam italic
+ReSharper.NAMESPACE_IDENTIFIER            namespace
+ReSharper.EXTENSION_METHOD_IDENTIFIER     method italic
+ReSharper.EVENT_IDENTIFIER                event
+ReSharper.MUTABLE_LOCAL_VARIABLE_IDENTIFIER local fx:indentActive:underline
+ReSharper.LATE_BOUND_IDENTIFIER           local italic
+ReSharper.FORMAT_STRING_ITEM              escape
+ReSharper.FORMAT_STRING_ITEM_2            escape
+ReSharper.MATCHED_FORMAT_STRING_ITEM      escape bg:brace
+ReSharper.STRING_ESCAPE_CHARACTER_2       escape
+ReSharper.PATH_IDENTIFIER                 string
+ReSharper.INACTIVE_PREPROCESSOR_BRANCH    inactive
+ReSharper.C_PREPROCESSOR_INACTIVE_BRANCH_V2 inactive
+ReSharper.BRACE_OUTLINE                   fx:indentActive:box
+
+// ── Unity ──
+ReSharper.UNITY_IMPLICITLY_USED_IDENTIFIER method bold
+ReSharper.UNITY_PERFORMANCE_CAMERA_MAIN   fx:todo:underline
+ReSharper.UNITY_PERFORMANCE_NULL_COMPARISON fx:todo:underline
+ReSharper.UNITY_PERFORMANCE_COSTLY_METHOD_INVOCATION fx:todo:underline
+
+// ── ASP.NET / Razor ──
+ReSharper.ASP_NET_MVC_ACTION              method
+ReSharper.ASP_NET_MVC_CONTROLLER          type
+ReSharper.ASP_NET_MVC_VIEW                string
+ReSharper.ASP_NET_MVC_VIEW_COMPONENT      type
+ReSharper.ASP_NET_MVC_AREA                namespace
+ReSharper.ASP_NET_RAZOR_CODE_BLOCK_TAG    keyword
+ReSharper.ASP_NET_RAZOR_TAG_HELPER_ELEMENT tag bold
+ReSharper.ASP_NET_RAZOR_TAG_HELPER_ATTRIBUTE attrName bold
+ReSharper.ASP_NET_RUN_AT_ATTRIBUTE        attrName
+
+// ── C++ / HLSL / Cg (shaders de Unity, Unreal) ──
+ReSharper.CPP_CLASS_IDENTIFIER            type
+ReSharper.CPP_STRUCT_IDENTIFIER           struct
+ReSharper.CPP_UNION_IDENTIFIER            struct
+ReSharper.CPP_ENUM_IDENTIFIER             enum
+ReSharper.CPP_ENUM_ENUMERATOR_IDENTIFIER  constant
+ReSharper.CPP_TYPEDEF_IDENTIFIER          type
+ReSharper.CPP_LOCAL_TYPEDEF_IDENTIFIER    type
+ReSharper.CPP_TEMPLATE_PARAMETER_IDENTIFIER typeParam italic
+ReSharper.CPP_DEPENDENT_NAME_IDENTIFIER   typeParam
+ReSharper.CPP_GLOBAL_FUNCTION_IDENTIFIER  method
+ReSharper.CPP_GLOBAL_VARIABLE_IDENTIFIER  field italic
+ReSharper.CPP_LOCAL_VARIABLE_IDENTIFIER   local
+ReSharper.CPP_CLASS_FIELD_IDENTIFIER      field
+ReSharper.CPP_STRUCT_FIELD_IDENTIFIER     field
+ReSharper.CPP_UNION_MEMBER_IDENTIFIER     field
+ReSharper.CPP_PREPROCESSOR_MACRO_IDENTIFIER constant
+ReSharper.CPP_OVERLOADED_OPERATOR_IDENTIFIER punct
+ReSharper.CPP_UE4_REFLECTION_SPECIFIER_IDENTIFIER attribute

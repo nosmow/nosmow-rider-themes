@@ -1,0 +1,65 @@
+{
+  "_comment": "Plantilla de la interfaz. name/dark/parentTheme/editorScheme/colors los rellena build.ps1 desde palettes/*.json",
+
+  "ui": {
+    "*": {
+      "background": "bg1",
+      "foreground": "fg",
+      "infoForeground": "fgDim",
+      "disabledForeground": "fgMuted",
+      "selectionBackground": "selection",
+      "selectionForeground": "fg",
+      "selectionInactiveBackground": "selectionInactive",
+      "hoverBackground": "hover",
+      "borderColor": "border",
+      "separatorColor": "border",
+      "focusColor": "accentSoft",
+      "focusedBorderColor": "accent",
+      "inactiveBackground": "bg1"
+    },
+
+    "MainWindow.background": "bg0",
+    "MainToolbar.background": "bg0",
+    "MainToolbar.inactiveBackground": "bg0",
+    "StatusBar.background": "bg0",
+    "StatusBar.borderColor": "bg0",
+    "ToolWindow.background": "bg1",
+    "ToolWindow.Header.background": "bg1",
+    "ToolWindow.Header.inactiveBackground": "bg1",
+    "ToolWindow.Stripe.background": "bg0",
+    "ToolWindow.Button.selectedBackground": "bg3",
+
+    "EditorTabs.background": "bg2",
+    "EditorTabs.underlinedTabBackground": "bg2",
+    "EditorTabs.underlineColor": "accent",
+    "EditorTabs.inactiveUnderlineColor": "fgMuted",
+    "EditorTabs.hoverBackground": "hover",
+    "EditorTabs.borderColor": "border",
+
+    "Tree.background": "bg1",
+    "Tree.selectionBackground": "selection",
+    "Tree.selectionInactiveBackground": "selectionInactive",
+    "List.background": "bg1",
+    "Table.background": "bg1",
+
+    "Popup.background": "bg2",
+    "Popup.borderColor": "border",
+    "Popup.Header.activeBackground": "bg3",
+    "Popup.Header.inactiveBackground": "bg2",
+    "ToolTip.background": "bg3",
+    "Notification.background": "bg2",
+
+    "Button.default.startBackground": "accentSoft",
+    "Button.default.endBackground": "accentSoft",
+    "Button.default.foreground": "fg",
+    "Link.activeForeground": "link",
+    "ProgressBar.progressColor": "accent",
+    "Component.focusColor": "accentSoft",
+    "Component.focusedBorderColor": "accent",
+
+    "ScrollBar.Mac.thumbColor": "scrollThumb",
+    "ScrollBar.Mac.hoverThumbColor": "scrollThumbHover",
+    "ScrollBar.thumbColor": "scrollThumb",
+    "ScrollBar.hoverThumbColor": "scrollThumbHover"
+  }
+}

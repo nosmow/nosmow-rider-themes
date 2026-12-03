@@ -1,0 +1,7 @@
+# Salidas de build.ps1
+out/
+dist/
+
+# Helpers locales
+install-on-close.ps1
+install.log

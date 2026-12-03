@@ -1,0 +1,9 @@
+{
+  "id": "com.nosmow.theme",
+  "name": "Nosmow Themes",
+  "version": "1.0.0",
+  "sinceBuild": "263",
+  "vendor": "nosmow",
+  "vendorUrl": "https://github.com/nosmow",
+  "vendorEmail": "nosmow.dev@gmail.com"
+}

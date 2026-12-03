@@ -1,0 +1,104 @@
+// JSON, YAML (incl. assets de Unity), SQL, Markdown, Dockerfile, .properties, RegExp
+
+// ── JSON ──
+JSON.PROPERTY_KEY       field
+JSON.STRING             string
+JSON.NUMBER             number
+JSON.KEYWORD            keyword
+JSON.VALID_ESCAPE       escape
+JSON.INVALID_ESCAPE     escape fx:error:wave
+JSON.LINE_COMMENT       comment italic
+JSON.BLOCK_COMMENT      comment italic
+JSON.BRACES             punct
+JSON.BRACKETS           punct
+JSON.COLON              punct
+JSON.COMMA              punct
+
+// ── YAML ──
+YAML_SCALAR_KEY         field
+YAML_SCALAR_VALUE       string
+YAML_SCALAR_STRING      string
+YAML_SCALAR_DSTRING     string
+YAML_SCALAR_LIST        string
+YAML_TEXT               text
+YAML_SIGN               punct
+YAML_ANCHOR             constant italic
+YAML_COMMENT            comment italic
+
+// ── SQL ──
+SQL_KEYWORD             keyword
+SQL_STRING              string
+SQL_NUMBER              number
+SQL_COMMENT             comment italic
+SQL_TYPE                type
+SQL_TABLE               type
+SQL_DATABASE_OBJECT     type
+SQL_SYNTHETIC_ENTITY    type italic
+SQL_SCHEMA              namespace
+SQL_COLUMN              field
+SQL_PROCEDURE           method
+SQL_PARAMETER           param
+SQL_VARIABLE            local
+SQL_LOCAL_ALIAS         local italic
+SQL_LABEL               punct
+SQL_BRACES              punct
+SQL_BRACKETS            punct
+SQL_PARENS              punct
+SQL_COMMA               punct
+SQL_DOT                 punct
+SQL_SEMICOLON           punct
+
+// ── Markdown ──
+MARKDOWN_HEADER_LEVEL_1 keyword bold
+MARKDOWN_HEADER_LEVEL_2 keyword bold
+MARKDOWN_HEADER_LEVEL_3 keyword
+MARKDOWN_HEADER_LEVEL_4 keyword
+MARKDOWN_HEADER_LEVEL_5 keyword
+MARKDOWN_HEADER_LEVEL_6 keyword
+MARKDOWN_BOLD           text bold
+MARKDOWN_ITALIC         text italic
+MARKDOWN_BLOCK_QUOTE    docComment italic
+MARKDOWN_CODE_SPAN      string
+MARKDOWN_CODE_BLOCK     string
+MARKDOWN_CODE_FENCE     comment
+MARKDOWN_LINK_TEXT      link
+MARKDOWN_LINK_DESTINATION comment fx:comment:underline
+MARKDOWN_LIST_ITEM      punct
+MARKDOWN_HRULE          punct
+MARKDOWN_TABLE_SEPARATOR punct
+
+// ── Dockerfile ──
+DOCKER_KEYWORD          keyword
+DOCKER_STRING           string
+DOCKER_NUMBER           number
+DOCKER_VARIABLE         field
+DOCKER_COMMENTS         comment italic
+DOCKER_BRACKETS         punct
+DOCKER_PARENTH          punct
+DOCKER_COMMA            punct
+DOCKER_DOT              punct
+
+// ── .properties / .ini / .editorconfig ──
+PROPERTIES.KEY          field
+PROPERTIES.VALUE        string
+PROPERTIES.KEY_VALUE_SEPARATOR punct
+PROPERTIES.LINE_COMMENT comment italic
+INI_KEY                 field
+INI_VALUE               string
+INI_SECTION             type bold
+INI_COMMENT             comment italic
+
+// ── Expresiones regulares ──
+REGEXP.CHARACTER        regexp
+REGEXP.CHAR_CLASS       type
+REGEXP.META             keyword
+REGEXP.QUANTIFIER       number
+REGEXP.ESC_CHARACTER    escape
+REGEXP.NAME             field
+REGEXP.OPTIONS          constant
+REGEXP.COMMENT          comment italic
+REGEXP.BRACES           punct
+REGEXP.BRACKETS         punct
+REGEXP.PARENTHS         punct
+REGEXP.COMMA            punct
+REGEXP.DOT              punct
