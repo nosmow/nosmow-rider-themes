@@ -1,4 +1,4 @@
-# Genera todos los temas desde palettes/*.json y mappings/*.map y los empaqueta en dist/NosmowThemes.jar
+# Genera todos los temas desde palettes/*.json y mappings/*.map y los empaqueta en dist/nosmow-rider-themes-<versión>.jar
 # Versión, nombre y vendor: metadata/plugin-info.json
 
 $ErrorActionPreference = 'Stop'
@@ -9,7 +9,8 @@ Add-Type -AssemblyName System.IO.Compression.FileSystem
 
 $out  = Join-Path $PSScriptRoot 'out'
 $dist = Join-Path $PSScriptRoot 'dist'
-$jar  = Join-Path $dist 'NosmowThemes.jar'
+$info = Get-Content (Join-Path $PSScriptRoot 'metadata\plugin-info.json') -Raw | ConvertFrom-Json
+$jar  = Join-Path $dist "nosmow-rider-themes-$($info.version).jar"
 $template = Join-Path $PSScriptRoot 'templates\ui.theme.json'
 $maps = Get-ChildItem (Join-Path $PSScriptRoot 'mappings') -Filter *.map | Sort-Object Name |
     Select-Object -ExpandProperty FullName

@@ -37,7 +37,7 @@ Windows + PowerShell 7 and a JetBrains Rider installation (its bundled JBR provi
 ./build.ps1
 ```
 
-Output: `dist/NosmowThemes.jar` → install with **Settings → Plugins → ⚙ → Install Plugin from Disk**.
+Output: `dist/nosmow-rider-themes-<version>.jar` → install with **Settings → Plugins → ⚙ → Install Plugin from Disk**.
 
 ## Project layout
 
@@ -56,5 +56,5 @@ To add a theme, copy a palette, change `name`, `id` and colors, and run `./build
 
 1. Bump `version` in `metadata/plugin-info.json` and add an entry to `metadata/change-notes.html`.
 2. `./build.ps1`
-3. First release: plugins.jetbrains.com → *Upload plugin* → `dist/NosmowThemes.jar`, license **MIT**, category **Theme**.
+3. First release: plugins.jetbrains.com → *Upload plugin* → `dist/nosmow-rider-themes-<version>.jar`, license **MIT**, category **Theme**.
    Updates: plugin page → *Upload Update*.
