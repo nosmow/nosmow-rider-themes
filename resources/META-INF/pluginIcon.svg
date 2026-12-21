@@ -1,26 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40">
-  <!-- Nosmow Themes: cielo crepuscular + panel de cristal con la "N" -->
+  <!-- Nosmow Themes: seis franjas translúcidas (una por tema) y la "N" -->
   <defs>
-    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#36285A"/>
-      <stop offset="0.55" stop-color="#1F2A3A"/>
-      <stop offset="1" stop-color="#1E4A47"/>
-    </linearGradient>
-    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.32"/>
-      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.08"/>
-    </linearGradient>
-    <linearGradient id="letter" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#96E6E0"/>
-      <stop offset="1" stop-color="#C792EA"/>
-    </linearGradient>
+    <clipPath id="r"><rect width="40" height="40" rx="8"/></clipPath>
   </defs>
-  <rect x="1" y="1" width="38" height="38" rx="9" fill="url(#sky)"/>
-  <!-- luna -->
-  <circle cx="30" cy="9.5" r="4" fill="#F5C77E"/>
-  <circle cx="31.8" cy="8.3" r="3.4" fill="#2A2C46"/>
-  <!-- panel de cristal -->
-  <rect x="6" y="11" width="24" height="23" rx="4.5" fill="url(#glass)" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="0.8"/>
-  <!-- N -->
-  <path d="M11.5 29V16h2.6l6.3 8.4V16h2.6v13h-2.5l-6.4-8.5V29z" fill="url(#letter)"/>
+  <g clip-path="url(#r)">
+    <rect width="40" height="40" fill="#1E2126"/>
+    <polygon points="-12.00,40.00 -6.86,40.00 21.14,0.00 16.00,0.00" fill="#6E9C93" fill-opacity="0.75"/>
+    <polygon points="-5.43,40.00 -0.29,40.00 27.71,0.00 22.57,0.00" fill="#5C8FBF" fill-opacity="0.75"/>
+    <polygon points="1.14,40.00 6.29,40.00 34.29,0.00 29.14,0.00" fill="#C98E5A" fill-opacity="0.75"/>
+    <polygon points="7.71,40.00 12.86,40.00 40.86,0.00 35.71,0.00" fill="#A37CF0" fill-opacity="0.75"/>
+    <polygon points="14.29,40.00 19.43,40.00 47.43,0.00 42.29,0.00" fill="#3F7F72" fill-opacity="0.75"/>
+    <polygon points="20.86,40.00 26.00,40.00 54.00,0.00 48.86,0.00" fill="#3C78A8" fill-opacity="0.75"/>
+  </g>
+  <polyline points="12,28 12,12 28,28 28,12" fill="none" stroke="#F2F4F7" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="butt"/>
 </svg>
